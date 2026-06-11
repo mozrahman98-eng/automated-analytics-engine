@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/git
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+outputs/
+charts/
+reports/
+
+# Database files
+*.db
